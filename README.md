@@ -1,2 +1,3 @@
 # Code-hardware
-Đây là  tài liệu code một bộ KIT PIC16F887 do mình tự thiết kế và lập trình.  Tài liệu này ngắn nhưng có đủ những thứ bạn cần lưu ý bào gồm một số chuẩn truyền thông và các sử dụng cũng như hướng dẫn lập trình sử dụng IC mở  rộng  ngõ ra 74HC595.
+
+Firmware and reference notes for a **PIC16F887** development kit that I designed and programmed. This concise guide covers key usage notes, common communication protocols, and programming examples for expanding output pins with the **74HC595** shift register.
